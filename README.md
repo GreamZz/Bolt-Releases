@@ -1,2 +1,9 @@
-# Bolt-Releases
-Bolt for Windows | Releases
+# Bolt для Windows
+
+[Скачать последнюю сборку](https://github.com/GreamZz/Bolt-Releases/releases/latest)
+
+В разделе Assets скачайте **Bolt-Windows.zip**. Распакуйте весь архив в одну папку и запустите **Bolt.exe**. Папка **_internal** должна находиться рядом с программой.
+
+Для обновления закройте Bolt через меню в трее. Замените Bolt.exe и папку _internal файлами из нового архива. Библиотека игр и настройки хранятся отдельно.
+
+Автоматические архивы GitHub «Source code» содержат только материалы этого репозитория. Приложение находится в Bolt-Windows.zip.
